@@ -23,6 +23,24 @@ I wanted to delete a pile of playlists without doing it one by one.
 
 So I wrote a console script for myself, then turned it into this extension for everyone.
 
+## What problem does it solve?
+Spotify has no checkboxes for deleting playlists in bulk, so cleaning up means deleting them one by one. This extension lets you tick many and delete them in one go, in Chromium-based browsers such as Chrome, Edge, Brave, Opera and Vivaldi (tested on Brave).
+
+### How to delete multiple playlists on Spotify at once?
+Install this extension, open the Spotify web player, scan your library, tick the playlists and click **Delete selected** twice.
+
+### Can I delete all my Spotify playlists without doing it one by one?
+Yes. Use **Select all**, untick the ones you want to keep, then delete. Liked Songs is not listed.
+
+### Why can't I shift+click or select multiple playlists on Spotify?
+Spotify's library doesn't offer multi-select for deleting playlists. This extension adds a list with checkboxes for that.
+
+### How do I remove duplicate, empty or imported playlists?
+Scan your library, use the filter box to find them by name, then tick and delete. It does not detect duplicates automatically, so check before you confirm.
+
+### Do I need Spotify Premium or an API key to mass delete playlists?
+No. It works by clicking through the web player you are already logged in to.
+
 ## Features
 - Scans your library and lists your playlists
 - One checkbox each: **ticked is deleted, unticked stays**
